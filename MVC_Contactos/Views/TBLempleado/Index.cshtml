@@ -1,0 +1,39 @@
+﻿@{
+    ViewData["Title"] = "Index";
+    Layout = "~/Views/Shared/_LayoutFacturacion.cshtml";
+}
+
+<h1>ADMON EMPLEADOS</h1>
+
+
+
+<div class="well"> <a href="~/TBLempleado/Nuevo"  class="btn btn-primary"> Nuevo </a> </div>
+
+<table class="table">
+    <tr>
+        <th>Nombre</th>
+        <th>Documento</th>
+        <th>Telefono</th>
+        <th>Correo</th>
+        <th>ACCIONES</th>
+        
+
+    </tr>
+
+
+    
+   
+        <tr>
+            <td>item.strNombre</td>
+            <td>item.NumDocumento</td>
+            <td>item.StrTelefono</td>
+            <td>item.StrEmail</td>
+            <td>
+                <a class="btn btn-info"> EDITAR </a>
+                <a class="btn btn-danger"> BORRAR </a>
+            </td>
+        </tr>
+    
+    
+    
+</table>

@@ -1,0 +1,75 @@
+{
+  "version": 2,
+  "dgSpecHash": "7zRutrPu8dM=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\MVC_Contactos\\MVC_Contactos\\MVC_Contactos.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "No se puede resolver 'Microsoft.VisualStudio.Web.CodeGeneration.Design (>= 9.0.0)' para 'net9.0'. PackageSourceMapping está habilitado. No se tuvieron en cuenta los siguientes orígenes: C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages, nuget.org.",
+      "projectPath": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\MVC_Contactos\\MVC_Contactos\\MVC_Contactos.csproj",
+      "filePath": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\MVC_Contactos\\MVC_Contactos\\MVC_Contactos.csproj",
+      "libraryId": "Microsoft.VisualStudio.Web.CodeGeneration.Design",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "No se puede resolver 'Microsoft.EntityFrameworkCore.SqlServer (>= 9.0.0)' para 'net9.0'. PackageSourceMapping está habilitado. No se tuvieron en cuenta los siguientes orígenes: C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages, nuget.org.",
+      "projectPath": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\MVC_Contactos\\MVC_Contactos\\MVC_Contactos.csproj",
+      "filePath": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\MVC_Contactos\\MVC_Contactos\\MVC_Contactos.csproj",
+      "libraryId": "Microsoft.EntityFrameworkCore.SqlServer",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "No se puede resolver 'EntityFramework (>= 6.5.1)' para 'net9.0'. PackageSourceMapping está habilitado. No se tuvieron en cuenta los siguientes orígenes: C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages, nuget.org.",
+      "projectPath": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\MVC_Contactos\\MVC_Contactos\\MVC_Contactos.csproj",
+      "filePath": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\MVC_Contactos\\MVC_Contactos\\MVC_Contactos.csproj",
+      "libraryId": "EntityFramework",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "No se puede resolver 'Microsoft.VisualStudio.Web.CodeGenerators.Mvc (>= 9.0.0)' para 'net9.0'. PackageSourceMapping está habilitado. No se tuvieron en cuenta los siguientes orígenes: C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages, nuget.org.",
+      "projectPath": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\MVC_Contactos\\MVC_Contactos\\MVC_Contactos.csproj",
+      "filePath": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\MVC_Contactos\\MVC_Contactos\\MVC_Contactos.csproj",
+      "libraryId": "Microsoft.VisualStudio.Web.CodeGenerators.Mvc",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "No se puede resolver 'System.Data.SqlClient (>= 4.9.0)' para 'net9.0'. PackageSourceMapping está habilitado. No se tuvieron en cuenta los siguientes orígenes: C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages, nuget.org.",
+      "projectPath": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\MVC_Contactos\\MVC_Contactos\\MVC_Contactos.csproj",
+      "filePath": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\MVC_Contactos\\MVC_Contactos\\MVC_Contactos.csproj",
+      "libraryId": "System.Data.SqlClient",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "No se puede resolver 'Microsoft.EntityFrameworkCore.Tools (>= 9.0.0)' para 'net9.0'. PackageSourceMapping está habilitado. No se tuvieron en cuenta los siguientes orígenes: C:\\Program Files\\dotnet\\library-packs, Microsoft Visual Studio Offline Packages, nuget.org.",
+      "projectPath": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\MVC_Contactos\\MVC_Contactos\\MVC_Contactos.csproj",
+      "filePath": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\MVC_Contactos\\MVC_Contactos\\MVC_Contactos.csproj",
+      "libraryId": "Microsoft.EntityFrameworkCore.Tools",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+﻿@model MVC_Contactos.Models.TBLEMPLEADO
+@{
+    ViewData["Title"] = "Nuevo";
+    Layout = "~/Views/Shared/_LayoutFacturacion.cshtml";
+}
+
+<h1 class="well">Ingreso Empleado</h1>
+
+@using (Html.BeginForm("Nuevo","Empleado",FormMethod.Post))
+{
+    <p> @Html.LabelFor(d => d.strNombre) : @Html.TextBoxFor(d => d.strNombre) </p>
+    <p> @Html.LabelFor(d => d.NumDocumento) : @Html.TextBoxFor(d => d.NumDocumento) </p>
+    <p> @Html.LabelFor(d => d.StrDireccion) : @Html.TextBoxFor(d => d.StrDireccion) </p>
+    <p> @Html.LabelFor(d => d.StrTelefono) : @Html.TextBoxFor(d => d.StrTelefono) </p>
+    <p> @Html.LabelFor(d => d.StrEmail) : @Html.TextBoxFor(d => d.StrEmail) </p>
+    <p> @Html.LabelFor(d => d.DtmIngreso) : @Html.TextBoxFor(d => d.DtmIngreso) </p>
+    <p> @Html.LabelFor(d => d.DtmRetiro) : @Html.TextBoxFor(d => d.DtmRetiro) </p>
+    <p> @Html.LabelFor(d => d.strDatosAdicionales) : @Html.TextBoxFor(d => d.strDatosAdicionales) </p>
+
+    <input value="Guardar"type="submit" class="btn btn-success" />
+    <a class="btn btn-primary" href="/Empleados" > Retornar </a>
+}
